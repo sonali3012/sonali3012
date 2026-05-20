@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sonali 👋
 
-<!--
-**sonali3012/sonali3012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computing and Information Technology student at Rochester Institute of Technology Dubai interested in software development, web development, databases, and cybersecurity. I enjoy building projects, learning new technologies, and improving my technical skills through hands on experience.
 
-Here are some ideas to get you started:
+Outside of tech, I enjoy reading, baking, listening to music, and playing games on my iPad.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+Java • Python • SQL • HTML • CSS • JavaScript • Spring Boot • MySQL • Git & GitHub
+
+## 🚀 Projects
+- Movie Management Web Application using Spring Boot & MySQL
+- Responsive websites using HTML, CSS, Flexbox, and multimedia features
+- JavaFX Quiz Application with client-server communication
+- Database design and SQL projects
+- Active Directory and cybersecurity research projecta
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/sonali-bugwandin/
